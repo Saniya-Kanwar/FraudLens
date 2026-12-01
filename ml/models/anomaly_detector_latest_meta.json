@@ -1,0 +1,87 @@
+{
+  "model_version": "v1.1.0",
+  "artifact_path": "C:\\Users\\Saniya Kanwar\\OneDrive\\Desktop\\FraudLens\\ml\\models\\anomaly_detector_v1_1_0.joblib",
+  "metadata_path": "C:\\Users\\Saniya Kanwar\\OneDrive\\Desktop\\FraudLens\\ml\\models\\anomaly_detector_v1_1_0_meta.json",
+  "training_samples": 960,
+  "test_samples": 240,
+  "model_metadata": {
+    "model_version": "v1.1.0",
+    "algorithm": "IsolationForest",
+    "is_fitted": true,
+    "trained_at": "2026-11-22T07:09:22.354536+00:00",
+    "feature_names": [
+      "amount",
+      "hist_avg_amount",
+      "amount_to_avg_ratio",
+      "hist_std_amount",
+      "tx_count_24h",
+      "tx_amount_sum_24h",
+      "time_since_prev_tx_hours",
+      "is_new_destination",
+      "device_sharing_count",
+      "hour_sin",
+      "hour_cos",
+      "is_off_hours"
+    ],
+    "feature_count": 12,
+    "hyperparameters": {
+      "n_estimators": 150,
+      "contamination": 0.08,
+      "anomaly_threshold": 0.7,
+      "random_state": 42
+    },
+    "calibration": {
+      "min_raw_score": -0.71037,
+      "max_raw_score": -0.368018,
+      "score_range": "[0.0000, 1.0000]",
+      "higher_is_anomalous": true
+    },
+    "risk_bands": {
+      "LOW": "[0.00, 0.45)",
+      "MEDIUM": "[0.45, 0.70)",
+      "HIGH": "[0.70, 0.85)",
+      "CRITICAL": "[0.85, 1.00]"
+    }
+  },
+  "evaluation": {
+    "model_version": "v1.1.0",
+    "anomaly_threshold": 0.7,
+    "sample_counts": {
+      "total": 240,
+      "normal": 221,
+      "anomalous": 19
+    },
+    "confusion_matrix": {
+      "true_positives": 14,
+      "false_positives": 0,
+      "true_negatives": 221,
+      "false_negatives": 5
+    },
+    "metrics": {
+      "precision": 1.0,
+      "recall": 0.7368,
+      "f1_score": 0.8485,
+      "roc_auc": 0.9969,
+      "accuracy": 0.9792
+    },
+    "score_separation": {
+      "mean_normal_score": 0.1681,
+      "mean_anomaly_score": 0.7672,
+      "score_delta": 0.599
+    },
+    "risk_band_distribution": {
+      "normal_traffic": {
+        "LOW": 216,
+        "MEDIUM": 5,
+        "HIGH": 0,
+        "CRITICAL": 0
+      },
+      "anomalous_traffic": {
+        "LOW": 1,
+        "MEDIUM": 4,
+        "HIGH": 7,
+        "CRITICAL": 7
+      }
+    }
+  }
+}

@@ -1,0 +1,59 @@
+# === Python ===
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# === Node / Frontend ===
+node_modules/
+dist/
+.next/
+.nuxt/
+.output/
+*.local
+
+# === Environment ===
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# === IDEs ===
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# === Docker ===
+*.log
+
+# === ML ===
+*.pkl
+*.joblib
+!ml/models/anomaly_detector_latest.joblib
+*.h5
+*.onnx
+ml/models/*.bin
+ml/data/
+
+# === Database ===
+*.sqlite
+*.db
+
+# === Misc ===
+*.bak
+*.tmp
+coverage/
+htmlcov/

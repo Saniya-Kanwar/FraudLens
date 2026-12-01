@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-cyber-bg text-cyber-text font-sans min-h-screen antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-heading tracking-tight;
+  }
+}
+
+/* Cyber Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: #080B09;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #26352D;
+  border-radius: 2px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #55E6A5;
+}
+
+/* Cyber Card & Glow Effects */
+.card-glow {
+  box-shadow: 0 0 24px -4px rgba(85, 230, 165, 0.06);
+}
+
+.card-glow-danger {
+  box-shadow: 0 0 24px -4px rgba(240, 106, 106, 0.12);
+}
+
+.cyber-panel {
+  background-color: #111914;
+  border: 1px solid #26352D;
+}
+
+.cyber-panel-elevated {
+  background-color: #17211A;
+  border: 1px solid #26352D;
+}
